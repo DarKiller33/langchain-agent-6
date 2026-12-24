@@ -105,7 +105,7 @@ Before running this project on your machine, ensure you have:
 Open your terminal (Linux/WSL, macOS, or Windows PowerShell) and clone the project:
 
 ```bash
-git clone https://github.com<YOUR_GITHUB_USERNAME>/langchain-agent-ai5.git
+git clone https://github.com/DarKiller33/langchain-agent-6.git
 cd langchain-agent-ai5
 ```
 
