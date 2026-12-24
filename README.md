@@ -1,9 +1,6 @@
 # Autonomous Multi-Step Reasoning Agent (LangChain & LangGraph)
 
-![Python](https://shields.io)
-![LangChain](https://shields.io)
-![LangGraph](https://shields.io)
-![Gemini](https://shields.io)
+
 
 An autonomous AI reasoning agent built with **LangChain**, **LangGraph**, and **Google Gemini (`gemini-3.5-flash-lite`)**. Unlike a standard chatbot that only predicts text, this agent analyzes user queries, decides whether external tools are required, executes multi-step tool chains, logs every intermediate reasoning step, and gracefully recovers from tool errors.
 
